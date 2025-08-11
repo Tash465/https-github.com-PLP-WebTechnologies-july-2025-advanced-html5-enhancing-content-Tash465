@@ -1,49 +1,19 @@
-<!DOCTYPE html> <!-- This tells the browser we are using HTML5 -->
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"> <!-- Makes sure our text shows up correctly (special characters too) -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Helps the site look good on phone screens -->
-    <title>Enhanced Form Example</title> <!-- This is the title that shows in the browser tab -->
-
-    <style>
-        /* Just some simple styling so the page looks neat */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.6;
-        }
-        header, footer {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        section {
-            margin-bottom: 40px;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-bottom: 20px;
-        }
-        table, th, td {
-            border: 1px solid #ccc; /* Gives table borders */
-        }
-        th, td {
-            padding: 10px;
-            text-align: left;
-        }
-        th {
-            background-color: #f4f4f4; /* Makes table header a different color */
-        }
-    </style>
+    <meta charset="UTF-8">
+    <!-- This makes the website work better on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form Example</title>
 </head>
 <body>
 
-<!-- This is the header of my page -->
+<!-- This is the header of the page with a big welcome title -->
 <header>
     <h1>Welcome to Our Enhanced Form Page</h1>
 </header>
 
-<!-- This section is just listing our services -->
+<!-- Section showing the services we offer in a bullet list -->
 <section>
     <h2>Our Services</h2>
     <ul>
@@ -53,7 +23,7 @@
     </ul>
 </section>
 
-<!-- This section shows a table with prices -->
+<!-- A table to show prices for each service -->
 <section>
     <h2>Pricing Table</h2>
     <table>
@@ -67,7 +37,7 @@
         <tbody>
             <tr>
                 <td>Web Development</td>
-                <td>Ksh 1000</td> <!-- Ksh is Kenyan Shillings -->
+                <td>Ksh 1000</td>
                 <td>Complete website development</td>
             </tr>
             <tr>
@@ -84,63 +54,64 @@
     </table>
 </section>
 
-<!-- This section is for showing some media like images, videos and audio -->
+<!-- Section for images, videos, and audio so the page looks more interesting -->
 <section>
     <h2>Media Showcase</h2>
 
-    <!-- Image with a caption -->
+    <!-- This figure has an image and a caption -->
     <figure>
          <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg"
        alt="Person working on web design project" width="600">
          <figcaption>Designing & developing responsive web design</figcaption>
     </figure>
 
-    <!-- Video with controls -->
+    <!-- This is a video with play controls -->
     <video width="300" controls>
        <source src="https://videos.pexels.com/video-files/3626154/3626154-uhd_2160_4096_25fps.mp4" type="video/mp4">
        Your browser does not support the video tag.
     </video>
 
-    <!-- Audio with controls -->
+    <!-- This is an audio clip with controls -->
     <audio controls>
         <source src="https://videostudio.cdn.speechify.com/scratchpad_4f6G4Vlb5YhXjtsY1SzdW98Yz0Z2/VOICEOVER_UTTERANCE/9f6cfd81-4d02-4577-9044-09f2240080d1.mp3" type="audio/mpeg">
         Your browser does not support the audio element.
     </audio> 
 </section>
 
-<!-- This section is for the contact form -->
+<!-- This is the contact form so people can reach us -->
 <section>
     <h2>Contact Us</h2>
+    <!-- The form will send data somewhere (right now it's just #) -->
     <form action="#" method="post" autocomplete="on">
-        <!-- fieldset is used to group form items -->
         <fieldset>
-            <legend>Contact Information</legend> <!-- Title for the form group -->
+            <!-- The legend is like a title for this part of the form -->
+            <legend>Contact Information</legend>
 
-            <!-- Name input -->
+            <!-- Name input, required so it can't be left blank -->
             <label for="name">Full Name:</label>
             <input type="text" id="name" name="name" placeholder="Jane Doe" required><br><br>
 
-            <!-- Email input -->
+            <!-- Email input, also required -->
             <label for="email">Email Address:</label>
             <input type="email" id="email" name="email" placeholder="jane.doe@example.com" required><br><br>
 
-            <!-- Phone input - Example shows Kenyan number format -->
+            <!-- Phone input, pattern makes sure it's a real number format (Kenya example given) -->
             <label for="phone">Phone Number:</label>
             <input type="tel" id="phone" name="phone" placeholder="+254712345678" 
                    pattern="^\+?\d{10,15}$" 
                    title="Please enter a valid phone number. Example: +254712345678" required><br><br>
 
-            <!-- Message box -->
+            <!-- A textarea for typing the message -->
             <label for="message">How can we help?</label><br>
             <textarea id="message" name="message" rows="5" cols="50" placeholder="Tell us about your project..." required></textarea><br><br>
 
-            <!-- Submit button -->
+            <!-- The button to send the form -->
             <button type="submit">Get in Touch →</button>
         </fieldset>
     </form>
 </section>
 
-<!-- Footer area -->
+<!-- The bottom of the page -->
 <footer>
     <p>&copy; 2025 Web Design Studio. All rights reserved.</p>
 </footer>

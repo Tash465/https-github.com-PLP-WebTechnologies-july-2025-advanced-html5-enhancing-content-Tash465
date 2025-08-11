@@ -1,27 +1,31 @@
-Enhanced HTML5 Form Page
-This is a simple HTML5 webpage I made while learning about forms, tables, lists, and media.
-It’s like a small company page where you can see the services, prices, and contact us using a form.
+Enhanced Form Example
+This is a simple HTML5 webpage I made to practice using lists, tables, media, and forms. I tried to make it look like a small web design service page.
 
-Features on my page:
--Header and Footer – Just to make the page look complete.
+What’s Inside:
+-Header – Just a welcome message for visitors.
 
--Services List – Shows what the business offers.
+-Services List – A bullet list of the services offered.
 
--Pricing Table – An Easy way to compare the services and prices.
+-Pricing Table – Shows each service with its price and a short description.
 
--Media Section – Includes an image, a video, and an audio clip.
+-Media Section – Has an image, a short video, and some audio to make it look more interesting.
 
--Contact Form – People can fill in their name, email, Kenyan phone number (example: +254712345678), and send a message.
+-Contact Form – A form where someone can type their name, email, phone number (with a Kenyan example: +254712345678), and a message.
 
-Why I made it like this:
--I wanted to practice HTML5 features like <ul>, <table>, <figure>, <audio>, <video>, and forms.
+-Footer – Just the copyright line.
 
--I used a placeholder to give hints for what the user should type.
+HTML5 Features Used:
+-Semantic tags like <header>, <section>, <footer>, and <figure>.
 
--I tried to make the form look more real by showing a Kenyan phone number example.
+-Lists (<ul>) and tables (<table>) to organize information.
 
-How to view it:
--Just open the file in any browser (like Chrome, Edge, or Firefox).
+-Media elements: <img>, <video>, and <audio>.
 
--Everything should work without any extra setup because it’s only HTML and CSS.
+-Form attributes like placeholder, required, autocomplete, and pattern for validation.
 
+-HTML5 validation so the form won’t submit unless the user fills it correctly.
+
+How It Works
+When someone tries to send the form without filling it properly, the browser will show a message telling them what’s wrong.
+
+The phone number field has a pattern so it expects numbers in the correct format (like a Kenyan phone number).
