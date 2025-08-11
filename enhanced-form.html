@@ -1,0 +1,149 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Enhanced Form Example</title> <!-- This is the title that shows in the browser tab -->
+
+    <style>
+        /* Just some simple styling so the page looks neat */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        header, footer {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table, th, td {
+            border: 1px solid #ccc; /* Gives table borders */
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4; /* Makes table header a different color */
+        }
+    </style>
+</head>
+<body>
+
+<!-- This is the header of my page -->
+<header>
+    <h1>Welcome to Our Enhanced Form Page</h1>
+</header>
+
+<!-- This section is just listing our services -->
+<section>
+    <h2>Our Services</h2>
+    <ul>
+        <li>Web Development - Custom responsive websites</li>
+        <li>Graphic Design - Logos, branding and print materials</li>
+        <li>SEO Optimization - Improve search engine rankings</li>
+    </ul>
+</section>
+
+<!-- This section shows a table with prices -->
+<section>
+    <h2>Pricing Table</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Service</th>
+                <th>Price</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Web Development</td>
+                <td>Ksh 1000</td> <!-- Ksh is Kenyan Shillings -->
+                <td>Complete website development</td>
+            </tr>
+            <tr>
+                <td>Graphic Design</td>
+                <td>Ksh 800</td>
+                <td>Custom graphics and branding</td>
+            </tr>
+            <tr>
+                <td>SEO Optimization</td>
+                <td>Ksh 500</td>
+                <td>Improve search engine rankings</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- This section is for showing some media like images, videos and audio -->
+<section>
+    <h2>Media Showcase</h2>
+
+    <!-- Image with a caption -->
+    <figure>
+         <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg"
+       alt="Person working on web design project" width="600">
+         <figcaption>Designing & developing responsive web design</figcaption>
+    </figure>
+
+    <!-- Video with controls -->
+    <video width="300" controls>
+       <source src="https://videos.pexels.com/video-files/3626154/3626154-uhd_2160_4096_25fps.mp4" type="video/mp4">
+       Your browser does not support the video tag.
+    </video>
+
+    <!-- Audio with controls -->
+    <audio controls>
+        <source src="https://videostudio.cdn.speechify.com/scratchpad_4f6G4Vlb5YhXjtsY1SzdW98Yz0Z2/VOICEOVER_UTTERANCE/9f6cfd81-4d02-4577-9044-09f2240080d1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio> 
+</section>
+
+<!-- This section is for the contact form -->
+<section>
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+        <!-- fieldset is used to group form items -->
+        <fieldset>
+            <legend>Contact Information</legend> <!-- Title for the form group -->
+
+            <!-- Name input -->
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required><br><br>
+
+            <!-- Email input -->
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="jane.doe@example.com" required><br><br>
+
+            <!-- Phone input - Example shows Kenyan number format -->
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+254712345678" 
+                   pattern="^\+?\d{10,15}$" 
+                   title="Please enter a valid phone number. Example: +254712345678" required><br><br>
+
+            <!-- Message box -->
+            <label for="message">How can we help?</label><br>
+            <textarea id="message" name="message" rows="5" cols="50" placeholder="Tell us about your project..." required></textarea><br><br>
+
+            <!-- Submit button -->
+            <button type="submit">Get in Touch →</button>
+        </fieldset>
+    </form>
+</section>
+
+<!-- Footer area -->
+<footer>
+    <p>&copy; 2025 Web Design Studio. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
